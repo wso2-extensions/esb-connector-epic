@@ -3,7 +3,7 @@
     "owner": "WSO2",
     "product": "MI",
     "category": "Developer Tools",
-    "documentationUrl": "https://github.com/wso2-extensions/esb-connector-epic/tree/2.0.0",
+    "documentationUrl": "https://mi.docs.wso2.com/en/latest/reference/connectors/epic-connector/epic-connector-overview/",
     "mavenGroupId": "org.wso2.integration.connector",
     "mavenArtifactId": "mi-connector-epic",
     "description": "The Epic connector allows you to access the Epic FHIR APIs through WSO2 Micro Integrator (WSO2 EI). Epic connector currently supports the R4 version of the FHIR standard.",
